@@ -5,6 +5,7 @@
   description: "A wireless bilateral smart-shoes system for center-of-pressure assessment and gamified balance training in children."
   url: "/projects/smart-shoes/"
   featured: true
+  image: "assets/images/project-smart-shoes.jpg"
 
 - title: "Balancing Trainer & Game"
   short: "BALANCE GAME"
@@ -13,6 +14,7 @@
   description: "A real-time laptop application that transforms bilateral pressure data into an interactive balance-training experience."
   url: "/projects/smart-shoes/"
   featured: true
+  image: "assets/images/project-balancing-game.png"
 
 - title: "Electronics & Microcontroller Experiments"
   short: "HARDWARE"
@@ -21,11 +23,13 @@
   description: "Hands-on experiments exploring sensors, LEDs, switches, microcontrollers, wireless communication, and embedded systems."
   url: "/projects/"
   featured: true
+  image: "assets/images/project-micro-controller.jpg"
 
 - title: "Smart Trashbin"
   short: "TRASHBIN"
   category: "Arduino · Life Science · Sensors"
-  year: 2026
+  year: 2025
   description: "A prototype of an automatic waste separator that detects and classifies organic and inorganic trash using sensors and servo mechanisms."
   url: "/projects/"
   featured: true
+  image: "assets/images/project-smart-trashbin.jpeg"
