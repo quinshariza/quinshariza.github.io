@@ -1,0 +1,21 @@
+<article class="project-card{% if include.project.featured %} featured{% endif %}">
+  {% if include.project.image %}
+    <img class="project-image" src="{{ include.project.image | relative_url }}" alt="{{ include.project.title }}">
+  {% else %}
+    <div class="project-image project-placeholder">
+      <span>{{ include.project.year }}</span>
+      <strong>{{ include.project.short | default: "PROJECT" }}</strong>
+    </div>
+  {% endif %}
+
+  <div class="project-body">
+    <div class="eyebrow">{{ include.project.category }}</div>
+    <h3>{{ include.project.title }}</h3>
+    <p>{{ include.project.description }}</p>
+
+    <div class="project-meta">
+      <span>{{ include.project.year }}</span>
+      <a href="{{ include.project.url | relative_url }}">View project →</a>
+    </div>
+  </div>
+</article>

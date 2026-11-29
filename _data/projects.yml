@@ -1,0 +1,23 @@
+- title: "Wireless Bilateral Smart Shoes"
+  short: "SMART SHOES"
+  category: "Research · Embedded Systems · IoT"
+  year: 2026
+  description: "A wireless bilateral smart-shoes system for center-of-pressure assessment and gamified balance training in children."
+  url: "/projects/smart-shoes/"
+  featured: true
+
+- title: "Balancing Trainer & Game"
+  short: "BALANCE GAME"
+  category: "Software · Data Visualization"
+  year: 2026
+  description: "A real-time laptop application that transforms bilateral pressure data into an interactive balance-training experience."
+  url: "/projects/smart-shoes/"
+  featured: true
+
+- title: "Electronics & Microcontroller Experiments"
+  short: "HARDWARE"
+  category: "Arduino · ESP32 · Electronics"
+  year: 2026
+  description: "Hands-on experiments exploring sensors, LEDs, switches, microcontrollers, wireless communication, and embedded systems."
+  url: "/projects/"
+  featured: true

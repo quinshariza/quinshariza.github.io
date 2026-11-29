@@ -1,0 +1,15 @@
+title: "Quinsha Masyitha Riza"
+description: "Academic, research, and engineering portfolio."
+url: ""
+baseurl: ""
+
+markdown: kramdown
+permalink: pretty
+theme: null
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor/
+  - .gitignore
