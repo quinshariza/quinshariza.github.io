@@ -21,3 +21,11 @@
   description: "Hands-on experiments exploring sensors, LEDs, switches, microcontrollers, wireless communication, and embedded systems."
   url: "/projects/"
   featured: true
+
+- title: "Smart Trashbin"
+  short: "TRASHBIN"
+  category: "Arduino · Life Science · Sensors"
+  year: 2026
+  description: "A prototype of an automatic waste separator that detects and classifies organic and inorganic trash using sensors and servo mechanisms."
+  url: "/projects/"
+  featured: true
